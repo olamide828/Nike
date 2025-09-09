@@ -60,6 +60,7 @@ nav {
 
 .middle-box ul li {
     list-style: none;
+    font-size: 15px;
 }
 
 .middle-box ul li a {
@@ -76,6 +77,10 @@ nav {
 
 .right-box {
     color: white;
+}
+
+.right-box svg {
+    display: none;
 }
 
 .hero-content {
@@ -184,6 +189,7 @@ nav {
 
     .right-box svg {
         fill: white;
+        display: block;
     }
 
     .middle-box ul {
